@@ -1,0 +1,17 @@
+# Database
+database.sqlite
+
+# Environment
+.env
+.env.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build
+dist/
+.next/
+out/
+build/
